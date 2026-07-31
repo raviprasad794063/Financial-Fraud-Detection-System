@@ -1,0 +1,21 @@
+transaction_id,customer_id,transaction_date,amount,merchant,category,country,device_type,failed_login_count,account_age_days,is_foreign_transaction,is_fraud
+1,1001,2026-01-01 09:12:00,42.50,Amazon,retail,US,ios,0,730,False,0
+2,1002,2026-01-01 23:41:00,5200.00,WireFast,money_transfer,NG,web,4,12,True,1
+3,1001,2026-01-02 10:03:00,18.20,Starbucks,food,US,ios,0,731,False,0
+4,1003,2026-01-03 02:22:00,7450.99,CryptoHub,crypto,RU,web,3,5,True,1
+5,1004,2026-01-03 14:10:00,96.70,Walmart,retail,US,android,0,410,False,0
+6,1005,2026-01-04 16:45:00,131.40,Shell,fuel,GB,pos,0,980,True,0
+7,1006,2026-01-05 01:15:00,3500.00,CryptoHub,crypto,CN,atm,5,22,True,1
+8,1007,2026-01-06 12:30:00,62.80,Target,retail,US,android,0,600,False,0
+9,1002,2026-01-06 12:49:00,4875.00,WireFast,money_transfer,NG,web,2,17,True,1
+10,1008,2026-01-07 08:20:00,210.34,Uber,travel,IN,android,0,320,True,0
+11,1009,2026-01-08 20:02:00,890.00,Airbnb,travel,BR,web,1,90,True,0
+12,1010,2026-01-09 03:05:00,9600.00,BestBuy,electronics,US,web,4,8,False,1
+13,1011,2026-01-09 11:36:00,7.90,Starbucks,food,US,ios,0,1240,False,0
+14,1012,2026-01-10 22:18:00,1420.10,Amazon,retail,AE,web,1,44,True,0
+15,1013,2026-01-11 04:59:00,6900.00,WireFast,money_transfer,RU,atm,6,3,True,1
+16,1014,2026-01-12 15:11:00,32.00,Shell,fuel,US,pos,0,400,False,0
+17,1015,2026-01-13 13:14:00,125.50,Walmart,retail,DE,android,0,850,True,0
+18,1016,2026-01-14 00:44:00,4110.00,CryptoHub,crypto,NG,web,3,31,True,1
+19,1017,2026-01-15 09:25:00,54.35,Target,retail,US,ios,0,533,False,0
+20,1018,2026-01-16 18:42:00,480.10,Airbnb,travel,ZA,web,0,275,True,0

@@ -1,0 +1,58 @@
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Environment and local secrets
+.env
+.env.*
+!.env.example
+
+# IDE and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Build and packaging artifacts
+build/
+dist/
+*.egg-info/
+
+# Generated pipeline outputs
+outputs/*
+!outputs/.gitkeep
+!outputs/figures/
+outputs/figures/*
+!outputs/figures/.gitkeep
+!outputs/powerbi/
+outputs/powerbi/*
+!outputs/powerbi/.gitkeep
+
+# Generated model binaries and local databases
+models/*
+!models/.gitkeep
+*.joblib
+*.pkl
+*.sqlite
+*.sqlite3
+*.db
+
+# Logs and temporary files
+*.log
+tmp/
+temp/
